@@ -4,7 +4,7 @@
 **Primary Archival DOIs:**  
 * Congressional & Legislative Law Creation Form: `10.5281/zenodo.24777602`  
 * Complete Policy Governance Suite (v6.0): `10.5281/zenodo.24278485`  
-**Public Petition:** https://c.org  
+**Public Petition:** https://c.org/Mn8dQnRpR7  
 
 ## December 2026 Federal Delegation Submissions
 
