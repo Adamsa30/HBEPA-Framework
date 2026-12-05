@@ -16,3 +16,4 @@
 | **2026-12-04** | U.S. Sen. Todd Young | Official Senate Correspondence Portal | Web CMS Ticket (`young.senate.gov`, Topic: `Labor`) | Confirmed |
 | **2026-12-04** | U.S. Sen. Jim Banks | Legislative Director Peyton Roth | Direct Staff Email (`peyton_roth@banks.senate.gov`) | Delivered |
 | **2026-12-04** | U.S. Sen. Jim Banks | Official Senate Correspondence Portal | Web CMS Ticket (`banks.senate.gov`, Topic: `Labor`) | Confirmed |
+| **2026-12-03** | U.S. Rep. Jim Baird | Indiana 4th District (Danville Office) | Certified USPS First Class Mail (`Docsmit ID: 1739975`, `Cert_1739975_TduSK1.pdf`, 4 pages) | Mailed by Docsmit (`2026-12-05`) |
