@@ -79,3 +79,24 @@
 * **Section 1 — Applicant Limited Authorization:** Applicant Name | Employee ID / DOB | Request Type (`[ ] Initial Evaluation` | `[ ] 30/60/90-Day Recertification` | `[ ] Material Change`) | Limited Release Signature & Date.
 * **Section 2 — Healthcare Provider Minimum-Information Certification:**
   1. *Qualifying Condition:* Physical, mental, or neurological condition substantially limiting conventional production tasks or commuting (`[ ] Yes` | `[ ] No` | `[ ] Unable to Determine`).
+  2. *Functional Limitation Domains:* `[ ] Conventional Task Execution` (unable to perform standard metric-driven duties) | `[ ] Transportation / Commuting Barrier` (unable to safely operate a motor vehicle or use conventional transit) | `[ ] Remote Presence Capacity` (clinically able to maintain scheduled electronic login/logout from home).
+  3. *Brief Functional Description & Expected Duration:* Work/travel restrictions only; `[ ] Temporary (___ days)` | `[ ] Long-Term / Ongoing` | `[ ] Indefinite (Periodic Review)`.
+* **Section 3 — Licensed Healthcare Provider Attestation:** Clinician Name & Credentials (`MD, DO, NP, PA, PhD, LCSW`) | Specialty & State License `#` | Practice/Clinic Name & Phone | Signature & Date.
+* **Section 4–6 — Optional Driver-Education Verification, Binary Routing & Privacy Log:**
+  * *Supplementary Verification:* Secondary school transcript reviewed (`[ ] Zero Driver Ed` | `[ ] Completed` | `[ ] Waived / N/A`); Driver's License/Transit Status (`[ ] Verified` | `[ ] Not Applicable`).
+  * *Limited Binary Determination Routed to HR:* `[ ] ELIGIBLE` | `[ ] ADDITIONAL INFORMATION REQUIRED` | `[ ] NOT ELIGIBLE` | Approved Validation Period & Checkpoint Interval (`30/60/90 Days`) | Non-Diagnostic Operational Restrictions Only.
+  * *Execution & Vault Log:* Occupational Health Liaison Signature & Date | Segregated Vault File ID & Transmission Timestamp.
+
+---
+
+## Form `HBEPA-505`: Jurisdiction-Specific Governing Law & State Compliance Addendum
+
+* **Section 1 — Underlying Agreement & Jurisdiction Track:** Employer Name | Participant Name | `HBEPA-101` File ID | Primary Remote Work State/County | Track Selection (`[ ] Track A: State of Indiana` | `[ ] Track B: Custom U.S. State Jurisdiction`).
+* **Section 2 — Track A: State of Indiana Specific Statutory Provisions:**
+  1. *Wage Payment & Claims (`Ind. Code § 22-2-5` & `§ 22-2-9`):* `HBEPA-PRES` compensation payable on regular semi-monthly/biweekly paydays; `Form HBEPA-303` adjustments disbursed no later than the next regular pay period.
+  2. *Minimum Wage & Overtime (`Ind. Code § 22-2-2`):* Compensated at no less than applicable federal or Indiana minimum wage (`Ind. Code § 22-2-2-4`), with pre-authorized non-exempt overtime at `1.5x` over 40 hours/week.
+  3. *Civil Rights (`Ind. Code § 22-9-1`):* Operates without waiving statutory rights under the Indiana Civil Rights Law or federal ADA interactive accommodation duties.
+  4. *At-Will Preservation & Non-Termination Rule:* Preserves Indiana at-will status while contractually binding Employer to a human-led interactive review (`Form HBEPA-202`) prior to separation upon block expiration.
+  5. *Indiana Venue & Choice of Law:* Governed by Indiana law; exclusive venue in state or federal courts serving `[County Name] County, Indiana`.
+* **Section 3 — Track B: Multi-State Customization Rider:** Governing State/County | Applicable State Minimum Wage/Overtime Statute | State Disability/Fair Employment Statute | Final Pay & Break/Expense Disclosures.
+* **Section 4 & 5 — Tax, Workers' Compensation, Privacy & Signatures:** Payroll tax withholding tied to verified home worksite; designated home workspace recognized solely for scheduled electronic presence under Workers' Compensation rules; protected under state data breach statutes (`Ind. Code § 24-4.9` where applicable); signed by Participant and HR Compliance Director.
