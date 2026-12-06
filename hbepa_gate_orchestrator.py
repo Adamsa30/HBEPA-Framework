@@ -513,3 +513,8 @@ if __name__ == "__main__":
 
     # Gate 4: Isolated Payroll Packet Generation
     payroll = orchestrator.payroll_gate.generate_payroll_packet(emp_id, pay_period="2026-12-01_to_2026-12-15")
+
+    print(f"[Gate 4] Payroll Packet: {json.dumps(payroll, indent=2)}")
+
+    # Verify Tamper-Evident Audit Log Integrity
+    print(f"[Audit] Chain Integrity Verified: {orchestrator.audit_log.verify_integrity()} ({len(orchestrator.audit_log.events)} events)")
