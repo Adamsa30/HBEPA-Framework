@@ -89,15 +89,12 @@
 | :--- | :--- |
 | [`user_portal_spec.md`](user_portal_spec.md) | `WCAG 2.2 AA` Participant Portal UI/UX specification and direct `VLAN-40` upload bridge |
 | [`management_dashboard_spec.md`](management_dashboard_spec.md) | Privacy-first HR & Supervisory Dashboard UI specification (`UI-SPEC-MGMT-v1.0`) |
-
-
 | [`portal_notifications.md`](portal_notifications.md) | Non-coercive participant portal and out-of-band notification templates (`NOTIF-PORTAL-v1.0`) |
 | [`pilot_implementation_tracker.md`](pilot_implementation_tracker.md) | Five-phase 12-month voluntary corporate pilot roadmap and empirical KPIs (`PILOT-TRK-12M-v1.0`) |
 | [`pilot_program_proposal.md`](pilot_program_proposal.md) | Institutional corporate and academic pilot program charter |
 | [`risk_mitigation_matrix.md`](risk_mitigation_matrix.md) | Cross-domain enterprise risk register and preventive/detective control matrix (`RISK-MTX-v1.0`) |
 | [`regional_operational_integration_addendum.md`](regional_operational_integration_addendum.md) | Indiana & U.S. operational integration addendum (IU Health, external MSPs, payroll partners) |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Open-source contributor standards, zero-PII rules, and peer-review guidelines |
-
 
 ### 5. Statutory Drafts, Wage-and-Hour & Comparative Law (9 Files)
 
