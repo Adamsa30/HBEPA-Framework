@@ -33,8 +33,7 @@
 * **No Surveillance Telemetry Panels:** Real-time screen thumbnails, webcam check-in modals, keystroke-per-minute charts, mouse-idle heatmaps, and Wi-Fi/GPS location pins are strictly forbidden.
 * **No Productivity Quota Scorecards:** Because `production_duties_exempt = TRUE` (`database_schema.sql`), participant profiles omit standard task-output leaderboards or quota-deficit alerts.
 
-
-| [`portal_notifications.md`](portal_notifications.md) | Non-coercive participant portal and out-of-band notification templates (`NOTIF-PORTAL-v1.0`) |
+Non-coercive participant portal and out-of-band notification templates (`NOTIF-PORTAL-v1.0`) |
 | [`pilot_implementation_tracker.md`](pilot_implementation_tracker.md) | Five-phase 12-month voluntary corporate pilot roadmap and empirical KPIs (`PILOT-TRK-12M-v1.0`) |
 | [`pilot_program_proposal.md`](pilot_program_proposal.md) | Institutional corporate and academic pilot program charter |
 | [`risk_mitigation_matrix.md`](risk_mitigation_matrix.md) | Cross-domain enterprise risk register and preventive/detective control matrix (`RISK-MTX-v1.0`) |
