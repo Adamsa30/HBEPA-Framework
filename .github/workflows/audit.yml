@@ -1,0 +1,57 @@
+name: HBEPA Compliance, Prototype & Guardrail Audit
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hbepa-integrity-audit:
+    name: Verify Three-Gate Prototypes & Privacy Guardrails
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Gate 2/3 Validation Prototype
+        run: python3 hbepa_validation_gate.py
+
+      - name: Run Full 4-Gate Orchestrator & Verify SHA-256 Audit Chain
+        run: python3 hbepa_gate_orchestrator.py
+
+      - name: Run Gate 4 T-14 Recertification & Cryptographic Erasure Daemon
+        run: python3 database_cleanup_cron.py
+
+      - name: Enforce Zero-PII & Anti-Surveillance Repository Guardrails
+        run: |
+          python3 - << 'EOF'
+          import pathlib, re, sys
+
+          errors = []
+          ssn_pattern = re.compile(r"\b\d{3}-\d{2}-\d{4}\b")
+
+          for path in pathlib.Path(".").rglob("*"):
+              if not path.is_file() or ".git" in path.parts:
+                  continue
+              text = path.read_text(encoding="utf-8", errors="ignore")
+              if ssn_pattern.search(text):
+                  errors.append(f"Potential SSN-formatted pattern detected in {path}")
+
+          if errors:
+              for err in errors:
+                  print(f"::error::{err}")
+              sys.exit(1)
+
+          print("All HBEPA prototype executions, SHA-256 audit chains, and zero-PII checks passed.")
+          EOF
