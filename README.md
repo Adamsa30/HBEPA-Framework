@@ -1,7 +1,5 @@
 # Home-Based Employment Preservation Accommodation (HBEPA) Framework
 
-| File | Description |
-| :--- | :--- |
 [![HBEPA Integrity Audit](https://github.com)](https://github.com)
 [![Zenodo Record](https://shields.io)](https://zenodo.org)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
@@ -20,9 +18,6 @@
 
 ## Core Architectural Pillars
 
-
-| File | Description |
-| :--- | :--- |
 1. **Gate 1 — Operational Data Firewall & Clinical Validation (`VLAN-40`):** Clinical certifications (`Form HBEPA-404`) and secondary-school driver-education transcripts are isolated in an HSM-encrypted Occupational Health vault, transmitting strictly flat binary tags (`"Eligible"`, `"Additional Information Required"`, or `"Not Eligible"`) to HR via Deep Packet Inspection (`DPI`).
 2. **Gate 2 — Accommodation Authorization & Quota Waiver (`VLAN-20`):** Written agreements (`Form HBEPA-101`) establish fixed **30-, 60-, or 90-day** evaluation blocks, preserve health/retirement benefits, waive baseline production quotas, and enforce a human-led **Non-Termination Guardrail**.
 3. **Gate 3 & Gate 4 — Cryptographic Attendance & FLSA Payroll (`HBEPA-PRES`):** Verifies shift boundaries via `AES-256-GCM` VPN + `NIST SP 800-63 AAL2/AAL3` hardware MFA—prohibiting continuous webcam, keystroke, or GPS surveillance—while logging hours transparently under **`HBEPA-PRES`** (`productive_work_certified = FALSE`).
@@ -95,7 +90,6 @@
 | [`user_portal_spec.md`](user_portal_spec.md) | `WCAG 2.2 AA` Participant Portal UI/UX specification and direct `VLAN-40` upload bridge |
 | [`management_dashboard_spec.md`](management_dashboard_spec.md) | Privacy-first HR & Supervisory Dashboard UI specification (`UI-SPEC-MGMT-v1.0`) |
 
-
 | [`portal_notifications.md`](portal_notifications.md) | Non-coercive participant portal and out-of-band notification templates (`NOTIF-PORTAL-v1.0`) |
 | [`pilot_implementation_tracker.md`](pilot_implementation_tracker.md) | Five-phase 12-month voluntary corporate pilot roadmap and empirical KPIs (`PILOT-TRK-12M-v1.0`) |
 | [`pilot_program_proposal.md`](pilot_program_proposal.md) | Institutional corporate and academic pilot program charter |
@@ -142,4 +136,4 @@
 
 ## Standardized Citation
 
-> Adamina, A. R. (2026). *Home-Based Employment Preservation Accommodation (HBEPA): A Proposed Policy Framework and Technical Reference Architecture* (Version 7.0). Zenodo. https://zenodo.org/records/24278485
+> Adamina, A. R. (2026). *Home-Based Employment Preservation Accommodation (HBEPA): A Proposed Policy Framework and Technical Reference Architecture* (Version 7.0). Zenodo. https://zenodo.org
