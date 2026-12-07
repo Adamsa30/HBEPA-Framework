@@ -2,8 +2,8 @@
 
 **Certified USPS Dispatches & Institutional Submissions — Home-Based Employment Preservation Accommodation (HBEPA)**  
 **Document ID:** `LEDGER-MAIL-v1.2` | **Principal Architect:** Anna Rashae Adamina (Avon, Indiana, USA)  
-**Zenodo DOI Series:** [`10.5281/zenodo.24776986`](https://zenodo.org/records/24776986) (`v7.0`) | **Working Paper:** [`zenodo.org/records/24278485`](https://zenodo.org/records/24278485)  
-**Policy Hub:** [`https://google.com`](https://sites.google.com/view/hbepapolicyframework/home) | **Repository:** [`https://github.com`](https://github.com/Adamsa30/HBEPA-Framework)
+**Zenodo DOI Series:** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986) (`v7.0`) | **Working Paper:** [`https://zenodo.org/records/24278485`](https://zenodo.org/records/24278485)  
+**Policy Hub:** [`https://sites.google.com/view/hbepapolicyframework/home`](https://sites.google.com/view/hbepapolicyframework/home) | **Repository:** [`https://github.com/Adamsa30/HBEPA-Framework`](https://github.com/Adamsa30/HBEPA-Framework)
 
 > **Zero-PII Ledger Policy:** In compliance with `CONTRIBUTING.md` and `SECURITY_HARDENING.md`, this public ledger records institutional recipient offices, dispatch dates, service classes, and certified Docsmit tracking identifiers only. All personal residential addresses, phone numbers, government ID numbers, and clinical evaluation records are strictly excluded.
 
@@ -28,7 +28,7 @@
 
 ## 2. Archival & Petition Cross-References
 
-* **Primary Zenodo Release (`v7.0`):** [`https://doi.org`](https://zenodo.org/records/24776986)
-* **Published Working Paper Record:** [`https://zenodo.org`](https://zenodo.org/records/24278485)
-* **Public Congressional Study Petition (`Change.org`):** [`https://c.org`](https://c.org/pMJW5t9xQ4)
+* **Primary Zenodo Release (`v7.0`):** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986)
+* **Published Working Paper Record:** [`https://zenodo.org/records/24278485`](https://zenodo.org/records/24278485)
+* **Public Congressional Study Petition (`Change.org`):** [`https://c.org/pMJW5t9xQ4`](https://c.org/pMJW5t9xQ4)
 * **Francophone Outreach & Translation Ledger:** [`registre_suivi_france.md`](https://github.com/Adamsa30/HBEPA-Framework)
