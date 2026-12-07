@@ -41,7 +41,7 @@ flowchart TB
     subgraph VAULT["VLAN-40: AIR-GAPPED CLINICAL VAULT (10.10.40.0/24)"]
         BROKER["DPI Binary String Broker<br/>(10.10.40.10 — Port 443 Only)"]
         HSM["Clinical DB + HSM Appliance<br/>(10.10.40.50 — AES-256)"]
-        FW <-->|"Strict Binary Schema Only<br/>({"op_verified": 1/0})"| BROKER
+        FW <-->|"Strict Binary Schema Only<br/>op_verified = 1 or 0"| BROKER
         BROKER <--> HSM
     end
 ```
