@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you cite or reference the Home-Based Employment Preservation Accommodation (HBEPA) framework, statutory drafts, or reference architecture, please use the metadata below."
+type: software
+title: "Home-Based Employment Preservation Accommodation (HBEPA): A Proposed Policy Framework and Technical Reference Architecture"
+version: "7.0"
+date-released: 2026-12-07
+url: "https://github.com"
+repository-code: "https://github.com"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.24776986
+authors:
+  - family-names: Adamina
+    given-names: Anna Rashae
+    city: Avon
+    region: Indiana
+    country: US
+keywords:
+  - disability accommodation
+  - remote work policy
+  - employment preservation
+  - Zero-Trust architecture
+  - FLSA compliance
+  - HIPAA data isolation
+  - anti-surveillance
+  - HBEPA
+preferred-citation:
+  type: report
+  title: "Home-Based Employment Preservation Accommodation (HBEPA): A Proposed Policy Framework and Technical Reference Architecture"
+  version: "7.0"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24776986
+  url: "https://zenodo.org"
+  authors:
+    - family-names: Adamina
+      given-names: Anna Rashae
