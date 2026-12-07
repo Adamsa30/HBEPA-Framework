@@ -33,7 +33,6 @@
 * **No Surveillance Telemetry Panels:** Real-time screen thumbnails, webcam check-in modals, keystroke-per-minute charts, mouse-idle heatmaps, and Wi-Fi/GPS location pins are strictly forbidden.
 * **No Productivity Quota Scorecards:** Because `production_duties_exempt = TRUE` (`database_schema.sql`), participant profiles omit standard task-output leaderboards or quota-deficit alerts.
 
-| [`pilot_implementation_tracker.md`](pilot_implementation_tracker.md) | Five-phase 12-month voluntary corporate pilot roadmap and empirical KPIs (`PILOT-TRK-12M-v1.0`) |
 | [`pilot_program_proposal.md`](pilot_program_proposal.md) | Institutional corporate and academic pilot program charter |
 | [`risk_mitigation_matrix.md`](risk_mitigation_matrix.md) | Cross-domain enterprise risk register and preventive/detective control matrix (`RISK-MTX-v1.0`) |
 | [`regional_operational_integration_addendum.md`](regional_operational_integration_addendum.md) | Indiana & U.S. operational integration addendum (IU Health, external MSPs, payroll partners) |
