@@ -1,15 +1,18 @@
 # Home-Based Employment Preservation Accommodation (HBEPA) Framework
 
-[![HBEPA Integrity Audit](https://github.com/Adamsa30/HBEPA-Framework)](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
-[![Zenodo DOI v7.0](https://shields.io)](https://zenodo.org/records/24776986)
+[![HBEPA Integrity Audit](https://github.com)](https://github.com)
+[![Zenodo Record](https://shields.io)](https://zenodo.org)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
-[![Bilingual Edition: Français](https://shields.io)](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
+[![Bilingual Edition: Français](https://shields.io)](https://github.com)
 
 **An open-source public policy framework, model statutory draft (*HBEPA Act*), and Zero-Trust technical reference architecture engineered to preserve active employment and employer-sponsored health coverage during 30-, 60-, or 90-day stabilization blocks without invasive employee surveillance.**
 
 **Principal Architect:** Anna Rashae Adamina (Avon, Indiana, USA)  
-**Primary Archival DOI (`v7.0`):** [`10.5281/zenodo.24776986`](https://zenodo.org/records/24776986) | **Working Paper (`v1.0.1`):** [`10.5281/zenodo.24218019`](https://zenodo.org/records/24218019) | **Concept DOI:** `24218017`  
-**Policy Portal:** [HBEPA Policy Framework](https://sites.google.com/view/hbepapolicyframework/home) | **French Repository:** [Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
+* **HBEPA Policy Framework Hub:** [https://sites.google.com/view/hbepapolicyframework/home](https://sites.google.com/view/hbepapolicyframework/home)
+* **Published Working Paper (Zenodo DOI):** [zenodo.org/records/24278485](https://zenodo.org/records/24776986) (`v7.0` DOI: `10.5281/zenodo.24776986`)
+* **Technical Reference Repository (GitHub):** [https://github.com/Adamsa30/HBEPA-Framework](https://github.com/Adamsa30/HBEPA-Framework)
+* **French Edition (GitHub):** [https://github.com/Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
+* **Public Congressional Study Petition (Change.org):** [c.org/pMJW5t9xQ4](https://c.org/pMJW5t9xQ4)
 
 ---
 
