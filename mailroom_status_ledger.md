@@ -22,7 +22,7 @@
 | **2026-11-03** | **IU Health Primary Care — West Hospital** | Avon, IN (`46123`) | **Docsmit ID `1723080`** (`USPS First Class, #10`) | 2-page Gate 1 Clinical Validation Framework Inquiry | **Mailed (`2026-11-05`)** |
 | **2026-12-03** | **U.S. Representative Jim Baird** (`IN-04`) | Danville, IN (`46122`) | **Docsmit ID `1739975`** (`USPS: 00270200802247039462`) | 4-page Legislative Packet (Cover Letter + 3-page *HBEPA Act* Law Creation Form) | **Received & Meeting Scheduled (`2026-12-18`)** |
 | **2026-12-07** | **Indiana House of Representatives** (`House District 40`) | Indianapolis, IN (`46204`) | **Docsmit ID `1740433`** (`USPS: 00270200802247131697`) | 1-page Signed Constituent Cover Letter & Canonical HBEPA Links | **USPS Delivered (`2026-12-12`)** |
-| **2026-12-07** | **U.S. Senator Jim Banks** (`Indiana`) | Fort Wayne, IN (`46802`) | **Docsmit ID `1740451`** (`USPS: 00270200802247130925`) | 1-page Executive Constituent Cover Letter & Canonical HBEPA Links | **Arrived at Fort Wayne PO (`2026-12-12`)** |
+| **2026-12-07** | **U.S. Senator Jim Banks** (`Indiana`) | Fort Wayne, IN (`46802`) | **Docsmit ID `1740451`** (`USPS: 00270200802247130925`) | 1-page Executive Constituent Cover Letter & Canonical HBEPA Links | **USPS Delivered (`2026-12-14`)** |
 | **2026-12-07** | **U.S. Senator Todd Young** (`Indiana`) | Indianapolis, IN (`46240`) | **Docsmit ID `1740460`** (`USPS: 00270200802247131105`) | 1-page Signed Executive Constituent Cover Letter & Canonical HBEPA Links | **USPS Delivered (`2026-12-12`)** |
 
 ---
