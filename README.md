@@ -131,7 +131,6 @@
 | [`patroncity_campaign_record.md`](patroncity_campaign_record.md) | Civic crowdfunding and public-policy advocacy campaign record |
 | [`mailroom_status_ledger.md`](mailroom_status_ledger.md) | Institutional correspondence and legislative submission tracking ledger |
 
-
 ### Statutory Legalization, Congressional Bill Draft & Safe-Harbor Blueprints (`December 22, 2026`)
 
 | Document Title | Reference ID | Zenodo DOI | Summary |
