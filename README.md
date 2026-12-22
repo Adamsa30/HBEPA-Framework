@@ -131,12 +131,14 @@
 | [`patroncity_campaign_record.md`](patroncity_campaign_record.md) | Civic crowdfunding and public-policy advocacy campaign record |
 | [`mailroom_status_ledger.md`](mailroom_status_ledger.md) | Institutional correspondence and legislative submission tracking ledger |
 
-### Statutory Legalization & Safe-Harbor Blueprints (`December 22, 2026`)
+### Statutory Legalization, Congressional Bill Draft & Safe-Harbor Blueprints (`December 22, 2026`)
 
 | Document Title | Reference ID | Zenodo DOI | Summary |
 | :--- | :---: | :---: | :--- |
 | **HBEPA Legalization Act — Model Legislative Blueprint** | `HBEPA-STAT-2026-V1` | [`10.5281/zenodo.25528267`](https://zenodo.org/records/25528267) | Codifies `HBEPA-PRES`, `FLSA`/`ADA` statutory alignment, refundable employer tax credits (`25%–50%`), and mandatory non-termination guardrails (`Concept DOI: 10.5281/zenodo.25528266`). |
 | **Time-Theft & Payroll-Fraud Safe Harbor FAQ** | `HBEPA-SAFEHARBOR-FAQ-V1` | [`10.5281/zenodo.25529079`](https://zenodo.org/records/25529079) | Compliance defense guide distinguishing unauthorized time falsification from bilateral `Form HBEPA-101` / `HBEPA-PRES` presence under `29 C.F.R. § 785.15` (*"engaged to wait"*) and `Ind. Code § 22-2-5`. |
+| **HBEPA and Workforce Retention Act of 2026 — Model Congressional Bill Draft** | `119th Cong., 2d Sess.` | [`10.5281/zenodo.25536555`](https://zenodo.org/records/25536555) | Formal `H.R.` bill text amending `ADA Title I` (adding `Sec. 102A`) and `FLSA Sec. 3(o)`, authorizing a 12-month DOL pilot and a 35% employer tax credit (up to `$15,000`/yr). |
+| **Implementation Roadmap & Operational Action Brief** | `HBEPA-ROADMAP-V1` | [`10.5281/zenodo.25537076`](https://zenodo.org/records/25537076) | Dual-pathway guide covering legislative sponsorship (`Pathway A`), voluntary private-sector adoption via `Forms 101/303/505` (`Pathway B`), and existing `FLSA`/HCBS mechanisms. |
 
 ---
 
