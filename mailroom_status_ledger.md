@@ -49,3 +49,15 @@
 * **Published Working Paper Record:** [`https://zenodo.org/search?q=parent.id%3A24218017&f=allversions%3Atrue&l=list&p=1&s=10&sort=version`](https://zenodo.org/search?q=parent.id%3A24218017&f=allversions%3Atrue&l=list&p=1&s=10&sort=version)
 * **Public Congressional Study Petition (`Change.org`):** [`https://c.org/pMJW5t9xQ4`](https://c.org/pMJW5t9xQ4)
 * **Francophone Outreach & Translation Ledger:** [`registre_suivi_france.md`](https://github.com/Adamsa30/HBEPA-Cadre-Francais/blob/main/registre_suivi_france.md)
+
+---
+
+## 4. Archival & Petition Cross-References
+
+* **Primary Zenodo Release (`v7.0`):** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986)
+* **Model Bill & Statutory Form (`Zenodo v4.0`):** [`https://zenodo.org/records/24777602`](https://zenodo.org/records/24777602)
+* **HBEPA Legalization Act — Model Legislative Blueprint (`HBEPA-STAT-2026-V1`):** [`https://zenodo.org/records/25528267`](https://zenodo.org/records/25528267) (`Concept DOI: 10.5281/zenodo.25528266`)
+* **Time-Theft & Payroll-Fraud Safe Harbor FAQ (`HBEPA-SAFEHARBOR-FAQ-V1`):** [`https://zenodo.org/records/25529079`](https://zenodo.org/records/25529079)
+* **Published Working Paper Record:** [`https://zenodo.org/communities/hbepa-framework/records?q=&l=list&p=1&s=10&sort=newest`](https://zenodo.org/communities/hbepa-framework/records?q=&l=list&p=1&s=10&sort=newest)
+* **Public Congressional Study Petition (`Change.org`):** [`https://c.org/pMJW5t9xQ4`](https://c.org/pMJW5t9xQ4)
+* **Francophone Outreach & Translation Ledger:** [`registre_suivi_france.md`](https://github.com/Adamsa30/HBEPA-Cadre-Francais/blob/main/registre_suivi_france.md)
