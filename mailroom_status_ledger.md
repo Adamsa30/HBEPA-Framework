@@ -51,3 +51,5 @@
 * **Published Working Paper Record:** [`https://zenodo.org/communities/hbepa-framework/records?q=&l=list&p=1&s=10&sort=newest`](https://zenodo.org/communities/hbepa-framework/records?q=&l=list&p=1&s=10&sort=newest)
 * **Public Congressional Study Petition (`Change.org`):** [`https://c.org/pMJW5t9xQ4`](https://c.org/pMJW5t9xQ4)
 * **Francophone Outreach & Translation Ledger:** [`registre_suivi_france.md`](https://github.com/Adamsa30/HBEPA-Cadre-Francais/blob/main/registre_suivi_france.md)
+* **HBEPA and Workforce Retention Act of 2026 — Model Congressional Bill Draft (`119th Cong., 2d Sess.`):** [`https://zenodo.org/records/25536555`](https://zenodo.org/records/25536555)
+* **Implementation Roadmap & Operational Action Brief (`HBEPA-ROADMAP-V1`):** [`https://zenodo.org/records/25537076`](https://zenodo.org/records/25537076)
