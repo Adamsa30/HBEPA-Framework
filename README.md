@@ -150,6 +150,7 @@
 | 2026-12-25 | **Indianapolis City-County Council** (M. Lewis, J. Barth, J. Evans, R. Allen, D. Boots, A. Nielsen, J. Brown, K. Graves, L. Robinson, R. Gibson, C. Perkins) | Electronic Mail (`indy.gov` + `City-County.Council@indy.gov`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:32 AM EST); Auto-replies logged for Dist. 8 & Dist. 13 |
 | 2026-12-25 | **Office of Indianapolis Mayor Joe Hogsett** | Electronic Mail (`info@joehogsett.com`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:34 AM EST) |
 | 2026-12-25 | **Indianapolis City-County Council — Direct Follow-Up** (Councilor J. Brown, Dist. 13; Councilman R. Gibson, Dist. 8) | Electronic Mail (`jesse@jesseforindy.com`, `rongibson.indy@gmail.com`) | Direct follow-up with HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:41 AM EST) |
+| 2026-12-25 | **The Association of Former Members of Congress (FMC)** (P. Weichlein, S. Schleidt, L. Harbison, P. Egenhofer, T. Baker, N. Kondo, E. Ardagna) | Electronic Mail (`usafmc.org`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (05:00 AM EST) |
 
 ---
 
