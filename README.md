@@ -152,6 +152,7 @@
 | 2026-12-25 | **Indianapolis City-County Council — Direct Follow-Up** (Councilor J. Brown, Dist. 13; Councilman R. Gibson, Dist. 8) | Electronic Mail (`jesse@jesseforindy.com`, `rongibson.indy@gmail.com`) | Direct follow-up with HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:41 AM EST) |
 | 2026-12-25 | **The Association of Former Members of Congress (FMC)** (P. Weichlein, S. Schleidt, L. Harbison, P. Egenhofer, T. Baker, N. Kondo, E. Ardagna) | Electronic Mail (`usafmc.org`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (05:00 AM EST) |
 | 2026-12-25 | **The National Judicial College (NJC)** (J. Lyngar, E. O'Brien, M. Burdick, E. Morgan-Beesley, A. Brandt, Info/Registrar/Dev/AR) | Electronic Mail (`judges.org` + `sesnyder@q.com`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (05:20 AM EST); Winter Break auto-replies logged (return Dec 28 / Jan 4) |
+| 2026-12-25 | **Indiana Judicial College / Indiana Office of Court Services (IOCS)** (V. Davis, A. Moise, C. Pully, J. Wiese, J. Bauer, K. Elliott, Helpdesk + Legal Support & Education Divisions) | Electronic Mail (`courts.in.gov`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (05:36 AM & 05:39 AM EST); Ticket `ISC-142741-X2T7Y` logged; offices reopen Dec 28 |
 
 ---
 
