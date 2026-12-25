@@ -141,6 +141,16 @@
 | **Implementation Roadmap & Operational Action Brief** | `HBEPA-ROADMAP-V1` | [`10.5281/zenodo.25537076`](https://zenodo.org/records/25537076) | Dual-pathway guide covering legislative sponsorship (`Pathway A`), voluntary private-sector adoption via `Forms 101/303/505` (`Pathway B`), and existing `FLSA`/HCBS mechanisms. |
 * **System Architecture & Data Flows:** [`ARCHITECTURE.md`](ARCHITECTURE.md) — End-to-end mTLS 1.3 ingress, SIEM/WORM audit logging, segregated HRIS/Payroll transmission, and Zero-PHI Clinical Boundary specification.
 
+### Municipal & Local Government Outreach (December 25, 2026)
+
+| Date | Recipient / Office | Contact / Channel | Submission Scope | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | **Avon Town Council** (D. Lowden, J. Puckett, S. Eisenbarth, R. Pope, G. Zusan) | Electronic Mail (`avonindiana.gov`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:20 AM EST) |
+| 2026-12-25 | **Danville Town Council** (D. Potter, B. Doub, G. Irby, M. Chatham, C. Gearld) | Electronic Mail (`danvillein.gov`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:27 AM EST) |
+| 2026-12-25 | **Indianapolis City-County Council** (M. Lewis, J. Barth, J. Evans, R. Allen, D. Boots, A. Nielsen, J. Brown, K. Graves, L. Robinson, R. Gibson, C. Perkins) | Electronic Mail (`indy.gov` + `City-County.Council@indy.gov`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:32 AM EST); Auto-replies logged for Dist. 8 & Dist. 13 |
+| 2026-12-25 | **Office of Indianapolis Mayor Joe Hogsett** | Electronic Mail (`info@joehogsett.com`) | HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:34 AM EST) |
+| 2026-12-25 | **Indianapolis City-County Council — Direct Follow-Up** (Councilor J. Brown, Dist. 13; Councilman R. Gibson, Dist. 8) | Electronic Mail (`jesse@jesseforindy.com`, `rongibson.indy@gmail.com`) | Direct follow-up with HBEPA Policy Framework Hub, Zenodo DOI (`24278485`), GitHub Repository, Change.org Petition | Sent (04:41 AM EST) |
+
 ---
 
 ## Standardized Citation
